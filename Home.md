@@ -3,8 +3,6 @@
 **Live Website:** https://fifa-mace.web.app  
 **Repository:** https://github.com/NoelEldhoNommy/FifaMACE
 
-<img width="1848" height="968" alt="image" src="https://github.com/user-attachments/assets/9bd25fa4-32f7-494f-a857-c2a11bb6e427" />
-
 
 **FIFA MACE** is a full-stack, mobile-first Progressive Web App (PWA) for FIFA World Cup match predictions, live tournament stats, interactive knockout brackets, leaderboards, and push notifications—built with Vanilla JavaScript, Tailwind CSS, and Firebase.
 
